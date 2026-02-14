@@ -1,0 +1,14 @@
+C:\Users\USER\Desktop\PV521_2\CSharp\TWoA\bin\Debug\net9.0\TWoA.exe
+C:\Users\USER\Desktop\PV521_2\CSharp\TWoA\bin\Debug\net9.0\TWoA.deps.json
+C:\Users\USER\Desktop\PV521_2\CSharp\TWoA\bin\Debug\net9.0\TWoA.runtimeconfig.json
+C:\Users\USER\Desktop\PV521_2\CSharp\TWoA\bin\Debug\net9.0\TWoA.dll
+C:\Users\USER\Desktop\PV521_2\CSharp\TWoA\bin\Debug\net9.0\TWoA.pdb
+C:\Users\USER\Desktop\PV521_2\CSharp\TWoA\obj\Debug\net9.0\TWoA.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\Desktop\PV521_2\CSharp\TWoA\obj\Debug\net9.0\TWoA.AssemblyInfoInputs.cache
+C:\Users\USER\Desktop\PV521_2\CSharp\TWoA\obj\Debug\net9.0\TWoA.AssemblyInfo.cs
+C:\Users\USER\Desktop\PV521_2\CSharp\TWoA\obj\Debug\net9.0\TWoA.csproj.CoreCompileInputs.cache
+C:\Users\USER\Desktop\PV521_2\CSharp\TWoA\obj\Debug\net9.0\TWoA.dll
+C:\Users\USER\Desktop\PV521_2\CSharp\TWoA\obj\Debug\net9.0\refint\TWoA.dll
+C:\Users\USER\Desktop\PV521_2\CSharp\TWoA\obj\Debug\net9.0\TWoA.pdb
+C:\Users\USER\Desktop\PV521_2\CSharp\TWoA\obj\Debug\net9.0\TWoA.genruntimeconfig.cache
+C:\Users\USER\Desktop\PV521_2\CSharp\TWoA\obj\Debug\net9.0\ref\TWoA.dll
